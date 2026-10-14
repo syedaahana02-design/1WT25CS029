@@ -1,1 +1,8 @@
-
+Title: Miss
+Full Name: Syeda Fathima
+USN: 1WT25CS029
+Semester: Third
+Section: A
+Branch: Computer Science Engineering
+Year of Admission: 2025
+College Name: GITW
