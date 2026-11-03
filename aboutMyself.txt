@@ -6,3 +6,6 @@ Section: A
 Branch: Computer Science Engineering
 Year of Admission: 2025
 College Name: GITW
+UG Degree: B.E-CSE 3rd Sem
+PUC: Mahesh PU College
+SSLC: B.L.R High School
