@@ -6,5 +6,4 @@ Subject Name: Project Management with Git
 Subject code: BCS358C
 Academic Year: 2025-26
 Mobile No: 1234567890
-Email:syedafathima.gitw@gmail.com
-College Name: GITW
+My Date of Joining to GITW: 08 Sept-2025
